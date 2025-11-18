@@ -1,0 +1,6 @@
+String entity = "Product"
+Class<?> clazz = Class.forName("com.saifmbarki.core.persistence.domain." + entity);
+String name = clazz.getSimpleName();
+Field[] fields = clazz.getFields();
+String packageName = clazz.getPackageName();
+Class<T> superClass = clazz.getSuperclass();
